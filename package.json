@@ -12,6 +12,6 @@
   "author": "Kevin Carter, deveca.dev",
   "license": "ISC",
   "dependencies": {
-    "csvtojson": "^2.0.10"
+    "csvtojson": "^2.0.13"
   }
 }
